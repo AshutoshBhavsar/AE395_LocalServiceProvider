@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servisto | Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Servisto</div>
+    <div class="nav-links">
+      <a href="/" onclick="logout()">Logout</a>
+    </div>
+  </nav>
+
+  <section class="dashboard">
+    <h2 id="userName"></h2>
+    <div id="bookingsContainer"></div>
+  </section>
+
+  <script src="https://cdn.socket.io/4.7.4/socket.io.min.js"></script>
+  <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
